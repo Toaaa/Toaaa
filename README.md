@@ -15,7 +15,7 @@
 <br />
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=toaaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dark&hide_border=true&hide=lua,javascript,css,scss,sass,hack,dockerfile,shell,html,c"
+    src="https://github-readme-stats.vercel.app/api/top-langs?username=toaaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dark&hide_border=true&hide=lua,javascript,css,scss,sass,hack,dockerfile,shell,html,c,c%2523%250A,c%2B%2B"
     height="210"
     alt="languages graph"
   />
