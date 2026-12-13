@@ -15,28 +15,20 @@
 <br />
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=toaaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dark&hide_border=true&hide=lua,javascript,css,scss,sass,hack,dockerfile,shell,html,c,c%2B%2B"
+    src="https://l.toaaa.de/api/top-langs?username=toaaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dark&hide_border=true&hide=javascript,c,c%2B%2B,php"
     height="210"
     alt="languages graph"
   />
 </div>
 <br />
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=toaaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=true"
-    height="170"
-    alt="stats graph"
-  />
-</div>
-<br />
 
 ## 💻 〣 Languages
-![Languages](https://skillicons.dev/icons?i=svelte,astro,ts,php,rust,go,cs)
+![Languages](https://skillicons.dev/icons?i=svelte,ts,rust,go,cs,lua,php)
 
 <br />
 
 ## 🛠️ 〣 Tools
-![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,ps,pr,github,git,nodejs,mysql,postgresql,docker,linux)
+![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,github,git,nodejs,mysql,postgresql,redis,docker,linux,tauri,unity,blender,ps,pr,github)
 
 <br />
 
